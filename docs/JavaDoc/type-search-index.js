@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"code.controller","l":"Controller"},{"p":"code.controller","l":"Labyrinth"}];updateSearchResults();
