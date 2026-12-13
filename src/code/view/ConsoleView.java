@@ -8,14 +8,14 @@ import code.model.Slime;
 /**
  * A view that prints the current state of the world to the console upon every
  * update.
- * 
+ *
  * @author Lennart Dreyer and Tilo von Eschwege
- * 
+ *
  * @version JDK 20.0.1, used APIs: VSCode and IntelliJ
  */
 public class ConsoleView implements View {
 
-	
+
 	/**
 	 * updates the ConsoleView.
 	 * **/

@@ -3,9 +3,9 @@ package code.model;
 /**
  * defines objects that can move in a given world, through user input.
  * A player can die, respawn and win.
- * 
+ *
  * @author Lennart Dreyer and Tilo von Eschwege
- * 
+ *
  * @version JDK 20.0.1, used APIs: VSCode and IntelliJ
  * **/
 class Player extends Movable{
@@ -16,7 +16,7 @@ class Player extends Movable{
      * @param world the world the Player belongs to, so the world of the game in this case. Used to see the map.**/
     Player(int x, int y, World world) {
         super(x, y, world);
-        
+
     }
 
     /**
@@ -35,7 +35,7 @@ class Player extends Movable{
 
             this.getWorld().setVictory(true);
 
-            
+
             System.out.println("Victory!");
         }
 

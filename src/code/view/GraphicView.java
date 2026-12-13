@@ -16,9 +16,9 @@ import code.model.Slime;
 
 /**
  * A graphical view of the world, with fancy sprites.
- * 
+ *
  * @author Lennart Dreyer and Tilo von Eschwege
- * 
+ *
  * @version JDK 20.0.1, used APIs: VSCode and IntelliJ
  */
 public class GraphicView extends JPanel implements View {
@@ -41,68 +41,68 @@ public class GraphicView extends JPanel implements View {
 	/**Gets the path of the src folder dynamically.**/
 	String filePath = new File("").getAbsolutePath();
 	/**Holds the floor image path.**/
-	String floorPath = filePath.concat("\\textures\\Labyrinth\\Tiles\\Stony_Wall.png");
+	String floorPath = filePath.concat("/textures/Labyrinth/Tiles/Stony_Wall.png");
 	/**Holds the wall image path.**/
-	String wallPath = filePath.concat("\\textures\\Labyrinth\\Tiles\\Stony_Wall2.png");
+	String wallPath = filePath.concat("/textures/Labyrinth/Tiles/Stony_Wall2.png");
 	/**Holds the goal image path.**/
-	String goalPath = filePath.concat("\\textures\\Labyrinth\\Goal\\Gate.png");
+	String goalPath = filePath.concat("/textures/Labyrinth/Goal/Gate.png");
 	/**Holds the victory image path.**/
-	String victoryPath = filePath.concat("\\textures\\Screens\\Victory\\Victory.png");
+	String victoryPath = filePath.concat("/textures/Screens/Victory/Victory.png");
 	/**Holds the defeat image path.**/
-	String defeatPath = filePath.concat("\\textures\\Screens\\Defeat\\Defeat2.png");
+	String defeatPath = filePath.concat("/textures/Screens/Defeat/Defeat2.png");
 	/**Holds the slime image path.**/
-	String slimePath = filePath.concat("\\textures\\Enemies\\Slime.png");
+	String slimePath = filePath.concat("/textures/Enemies/Slime.png");
 	/**Holds the goblin image path.**/
-	String goblinPath = filePath.concat("\\textures\\Enemies\\Goblin.png");
+	String goblinPath = filePath.concat("/textures/Enemies/Goblin.png");
 	/**Holds the eye image path.**/
-	String eyePath = filePath.concat("\\textures\\Enemies\\Floating_Eye.png");
+	String eyePath = filePath.concat("/textures/Enemies/Floating_Eye.png");
 
 	/**Holds all the image paths of the walking loop.**/
 	String[] playerWalkingLoopPaths = {
 		//Direction 1
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_1\\WL_D1_1.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_1\\WL_D1_2.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_1\\WL_D1_3.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_1\\WL_D1_4.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_1\\WL_D1_5.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_1\\WL_D1_6.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_1\\WL_D1_7.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_1\\WL_D1_8.png"),
-		
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_1/WL_D1_1.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_1/WL_D1_2.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_1/WL_D1_3.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_1/WL_D1_4.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_1/WL_D1_5.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_1/WL_D1_6.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_1/WL_D1_7.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_1/WL_D1_8.png"),
+
 		//Direction 2
-		
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_2\\WL_D2_1.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_2\\WL_D2_2.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_2\\WL_D2_3.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_2\\WL_D2_4.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_2\\WL_D2_5.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_2\\WL_D2_6.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_2\\WL_D2_7.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_2\\WL_D2_8.png"),
+
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_2/WL_D2_1.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_2/WL_D2_2.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_2/WL_D2_3.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_2/WL_D2_4.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_2/WL_D2_5.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_2/WL_D2_6.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_2/WL_D2_7.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_2/WL_D2_8.png"),
 
 		//Direction 3
 
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_3\\WL_D3_1.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_3\\WL_D3_2.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_3\\WL_D3_3.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_3\\WL_D3_4.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_3\\WL_D3_5.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_3\\WL_D3_6.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_3\\WL_D3_7.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_3\\WL_D3_8.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_3/WL_D3_1.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_3/WL_D3_2.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_3/WL_D3_3.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_3/WL_D3_4.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_3/WL_D3_5.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_3/WL_D3_6.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_3/WL_D3_7.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_3/WL_D3_8.png"),
 
 		//Direction 4
 
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_4\\WL_D4_1.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_4\\WL_D4_2.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_4\\WL_D4_3.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_4\\WL_D4_4.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_4\\WL_D4_5.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_4\\WL_D4_6.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_4\\WL_D4_7.png"),
-		filePath.concat("\\textures\\Player\\Knight\\Walking_Loop\\Direction_4\\WL_D4_8.png")
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_4/WL_D4_1.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_4/WL_D4_2.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_4/WL_D4_3.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_4/WL_D4_4.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_4/WL_D4_5.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_4/WL_D4_6.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_4/WL_D4_7.png"),
+		filePath.concat("/textures/Player/Knight/Walking_Loop/Direction_4/WL_D4_8.png")
 	};
-	
+
 
 
 	/**Will display the floor Image at overgiven coordinates in the {@link GraphicView#paint(Graphics)} method.
@@ -145,17 +145,17 @@ public class GraphicView extends JPanel implements View {
 
 
 	/**constructs a GraphicView object.
-	 * 
-	 * 
+	 *
+	 *
 	 * @param fieldDimension specifies how big every grid of the world is.
-	 * 
+	 *
 	 * @param world is necessary to access the coordinates of every object.
 	 * **/
 	public GraphicView(Dimension fieldDimension, World world) {
 		this.fieldDimension = fieldDimension;
 		this.world = world;
 
-		
+
 		try {
 			this.floorImg = ImageIO.read(new File(floorPath));
 			this.wallImg = ImageIO.read(new File(wallPath));
@@ -170,13 +170,12 @@ public class GraphicView extends JPanel implements View {
 			for(int i = 0; i < playerWalkingLoopPaths.length; i++) {
 				this.playerWalkingLoop.add(i, ImageIO.read(new File(playerWalkingLoopPaths[i])));
 			}
-			
-			
+
 		} catch (Exception e) {
+			System.out.println("Constructor of Graphic View failed with error:\n");
 			System.out.println(e);
 		}
 	}
-	
 
 
 
@@ -187,7 +186,8 @@ public class GraphicView extends JPanel implements View {
 
 
 
-	
+
+
 	/**
 	 * Paints all visible objects into the world.
 	 */
@@ -196,7 +196,7 @@ public class GraphicView extends JPanel implements View {
 	public void paint(Graphics g) {
 
 
-		
+
 
 		//Paint the floor tiles, that the player can walk on. The paths get painted every frame again, because the player and enemy are walking over them.
 		//To avoid coloring the floor tiles with the texture of the enemy and player, the floor tiles need to be repainted every frame.
@@ -204,7 +204,7 @@ public class GraphicView extends JPanel implements View {
 		////TODO: Only repaint the floor-tiles, which have been walked on / painted to another texture.////
 		for (int row = 0; row < this.world.getHeight(); row++) {
 			for (int col = 0; col < this.world.getWidth(); col++) {
-				if(world.getMap()[row][col] == "." || world.getMap()[row][col] == "S" || world.getMap()[row][col] == "P" || world.getMap()[row][col] == "G" || world.getMap()[row][col] == "E" || world.getMap()[row][col] == "X" || world.getMap()[row][col] == "I" ) {			
+				if(world.getMap()[row][col] == "." || world.getMap()[row][col] == "S" || world.getMap()[row][col] == "P" || world.getMap()[row][col] == "G" || world.getMap()[row][col] == "E" || world.getMap()[row][col] == "X" || world.getMap()[row][col] == "I" ) {
 
 					g.drawImage(floorImg , col * this.fieldDimension.width, row * this.fieldDimension.height, null);
 
@@ -259,13 +259,13 @@ public class GraphicView extends JPanel implements View {
 
 	/**
 	 * repaints all the objects inside of the world.
-	 * 
+	 *
 	 * @param world isn't used, but is required since we are implementing view.
 	 * **/
 	@Override
-	public void update(World world) { //The parameter world isn't needed anymore, 
+	public void update(World world) { //The parameter world isn't needed anymore,
 									  //but can't be removed without changing the interface view.
 		repaint();
 	}
-	
+
 }
